@@ -1,0 +1,1 @@
+{ "name": "wallpapers", "version": "0.3.0", "description": "Eight live ASCII tile wallpapers behind the chat, picked with /wallpaper; Claude Code by default", "types": "./types/index.d.ts" }
