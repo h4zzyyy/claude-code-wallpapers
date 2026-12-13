@@ -1,0 +1,11 @@
+{
+  "name": "hzedzn",
+  "owner": { "name": "Ronit Seauta" },
+  "plugins": [
+    {
+      "name": "wallpapers",
+      "source": "./plugins/wallpapers",
+      "description": "Live ASCII wallpapers behind the Claude Code chat, picked with /wallpaper"
+    }
+  ]
+}
